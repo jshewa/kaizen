@@ -23,7 +23,7 @@ No file there yet? Then the first version is still on its way.
 - **Every version is signed.** Your phone only installs an update that carries the same signature as the Kaizen you have, so nobody can slip you a fake one as an update.
 - **Every version is checked before it comes out.** The release stops if a test fails, or if Kaizen suddenly asks for a new permission or contains a part from a new source.
 - **It is kept up to date.** From January 2027, the parts Kaizen is built from are updated and checked for known security holes every month.
-- **The code was checked for backdoors.** This was done with AI on 23 December 2026, for Kaizen 1.0.11, and it found none. The finished app file of that version was checked too.
+- **The code was checked for backdoors.** This was done with AI on 23 December 2026, for Kaizen 1.0.14, and it found none. The finished app file of that version was checked too.
 
 No check can promise that an app is perfect, but these lower the risk.
 
