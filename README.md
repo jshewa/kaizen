@@ -24,10 +24,4 @@ No file there yet? Then the first version is still on its way.
 
 The full terms are in the app: More > About > Terms and disclaimer.
 
-## Credit
-
-BJJ Map in Kaizen is based on [BJJ Graph](https://bjjgraph.org) by Diogo Seca. Kaizen adapted it and added its own features. BJJ Graph keeps its own licence, [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): free to use and change, not to sell.
-
-Required Notice: Copyright 2024-2026 Diogo Seca (https://bjjgraph.org)
-
 *-madebyFoku*
