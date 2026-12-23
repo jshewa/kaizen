@@ -16,6 +16,17 @@ No file there yet? Then the first version is still on its way.
 
 **Updating:** install the newer file over the one you have. What you logged stays. Don't uninstall first, because that deletes it.
 
+## Is it safe?
+
+- **It can't go online.** Kaizen doesn't have Android's internet permission, so it can't send what you log anywhere. You can check this yourself in your phone's settings, in the full list of Kaizen's permissions.
+- **Your backups can have a password.** You save them yourself, where you want. With a password, nobody else can read them.
+- **Every version is signed.** Your phone only installs an update that carries the same signature as the Kaizen you have, so nobody can slip you a fake one as an update.
+- **Every version is checked before it comes out.** The release stops if a test fails, or if Kaizen suddenly asks for a new permission or contains a part from a new source.
+- **It is kept up to date.** From January 2027, the parts Kaizen is built from are updated and checked for known security holes every month.
+- **The code was checked for backdoors.** This was done with AI on 23 December 2026, for Kaizen 1.0.11, and it found none. The finished app file of that version was checked too.
+
+No check can promise that an app is perfect, but these lower the risk.
+
 ## Terms
 
 - Kaizen is free. Nobody may sell it, or pass it on as part of something paid.
